@@ -377,4 +377,4 @@ sending message...
 socket connection closed
 ```
 
-![Sample Service WebSocket UI and OpenAM](./images/openam-openig-websocket/sample-service-ws-ui-openam.png)
+![Sample Service WebSocket UI and OpenAM](https://raw.githubusercontent.com/wiki/OpenIdentityPlatform/OpenIG/images/openam-openig-websocket/sample-service-ws-ui-openam.png)
