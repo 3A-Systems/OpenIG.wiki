@@ -1,4 +1,4 @@
-## <img alt="Logo" src="https://repository-images.githubusercontent.com/829454171/7320fdcb-b6c4-4e03-bb14-22892de1e8d3" width="500"/>
+## <img alt="Logo" src="https://repository-images.githubusercontent.com/829454171/d6f146e2-50ef-49c4-bea4-b8104c53b611" width="500"/>
 
 Интернет шлюз (реверсивный прокси) контроля доступа к UI и API.
 
